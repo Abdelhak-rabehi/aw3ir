@@ -231,7 +231,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       displayContactList();
 
-      form.reset();
+      form.querySelectorAll('input').forEach(item => item.value = "");
 
       fields.forEach(function (id) {
         document.getElementById(id).dispatchEvent(
